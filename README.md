@@ -35,6 +35,11 @@
 - ✨ SKU Programming Contest (2022.12.05)
 - 🌟 SQL Developer (2023.04.14)
 
+### Courses and Badges
+
+- 🤗 [Hugging Face Agents Course - Fundamentals of Agents, Unit 1](assets/hf-agents-fundamentals.png) (2026.12.16)
+- ☁️ [Google Cloud Skill Badge - Prompt Design in Vertex AI](https://www.credly.com/badges/36cb1d54-0054-43dd-8e4e-9c44b2205f12) (2026.12.23)
+
 ### Experiences
 
 - 🐣 PAPER AND PENCIL - LG Uplus Intern (2018.06 ~ 08)
