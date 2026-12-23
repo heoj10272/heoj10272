@@ -1,12 +1,11 @@
 # 👋 Hello! 
-<img align='right' src="https://user-images.githubusercontent.com/89104369/181484867-be228dc9-54f0-4581-a995-c3815d07098e.png">
 
 [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/huh._.zz) 
-[![GitHub Badge](https://img.shields.io/badge/Tech%20Blog-555263?style=flat&logo=GitHub&logoColor=white)](https://heoj10272.github.io/)
+[![GitHub Badge](https://img.shields.io/badge/Tech%20Blog-555263?style=flat&logo=GitHub&logoColor=white)](https://hjy.today/)
 
 ### Who Am I
 
-- ✏ I'm majoring in Computer Engineering
+- ✏ Backend developer at SK m&service, working with Oracle and Java/Spring
 - 🚅 My hometown is Ulsan, Gyeongsangnam-do in Korea
 
 <hr/>
@@ -31,7 +30,7 @@
 
 ### Awarded and Certified
 
-- 🌟 AWS Certified Solutions Architect - Associate certificate (2022.07.27)
+- 🌟 AWS Certified Solutions Architect - Associate certificate (2022.07 ~ 2025.07)
 - ✨ SKU Programming Contest (2022.12.05)
 - 🌟 SQL Developer (2023.04.14)
 
@@ -45,9 +44,4 @@
 - 🐣 PAPER AND PENCIL - LG Uplus Intern (2018.06 ~ 08)
 - 🐣 PAPER AND PENCIL - LX Pantos Intern (2022.03 ~ 05)
 - 🐣 SK m&service - Intern (2023.01.02 ~ 2023.02.28) 
-- 🐤 SK m&service - Employee (2023.03.06 ~ ) 
-
-<hr/>
-
-<a href="https://solved.ac/profile/heoj10272"><img src="https://github-readme-solvedac-hyp3rflow.vercel.app/api/?handle=heoj10272"></a>
-<hr/>
+- 🐤 SK m&service - Employee (2023.03.06 ~ )
