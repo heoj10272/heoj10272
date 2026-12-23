@@ -11,13 +11,13 @@
 
 ### Tech Stack
 
-<img src="https://img.shields.io/badge/Oracle-F80000?style=square&logo=Oracle&logoColor=white"> <img src="https://img.shields.io/badge/Java-007396?style=square&logo=Java&logoColor=white"> <img src="https://img.shields.io/badge/Spring-6DB33F?style=square&logo=Spring&logoColor=white">
+<img src="https://img.shields.io/badge/Oracle-F80000?style=square&logo=Oracle&logoColor=white"> <img src="https://img.shields.io/badge/Java-007396?style=square&logo=Java&logoColor=white"> <img src="https://img.shields.io/badge/Spring-6DB33F?style=square&logo=Spring&logoColor=white"> <img src="https://img.shields.io/badge/MyBatis-B71C1C?style=square" alt="MyBatis"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=square&logo=MySQL&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Go-00ADD8?style=square&logo=Go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/AWS-232F3E?style=square" alt="AWS"> <img src="https://img.shields.io/badge/Datadog-632CA6?style=square&logo=Datadog&logoColor=white" alt="Datadog">
 
 <hr/>
 
 ### Experiences
 
-- 🐤 SK m&service - Employee (2023.03.06 ~ )
+- 🐤 SK m&service - Backend Developer (2023.03.06 ~ )
 - 🐣 SK m&service - Intern (2023.01.02 ~ 2023.02.28) 
 - 🐣 PAPER AND PENCIL - LX Pantos Intern (2022.03 ~ 05)
 - 🐣 PAPER AND PENCIL - LG Uplus Intern (2018.06 ~ 08)
@@ -42,5 +42,4 @@
 - 🏛 Studied in Seokyoung University (2017.03 ~ 2023.02.16)
 - 🥚 Samsung - DX Part Summer S/W Algorithm Empowerment (2022.07.18 ~ 08.19)
 - 🥚 Samsung SDS - Summer Algorithm Special Lecture (2022.07.04 ~ 07.15)
-- 🥚 goorm - Kubernetes professional training course (2022.10.11 ~ 12.30)
 - 🥚 SKU - Summer Coding Test Special Lecture (2022.07.03 ~ 07.30)
