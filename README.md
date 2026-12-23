@@ -34,6 +34,10 @@
 - ✨ SKU Programming Contest (2022.12.05)
 - 🌟 SQL Developer (2023.04.14)
 
+### Algorithm
+
+[![solved.ac Gold II, 369 solved](https://mazassumnida.wtf/api/generate_badge?boj=heoj10272)](https://solved.ac/profile/heoj10272)
+
 ### Courses and Badges
 
 - 🤗 [Hugging Face Agents Course - Fundamentals of Agents, Unit 1](assets/hf-agents-fundamentals.png) (2026.12.16)
