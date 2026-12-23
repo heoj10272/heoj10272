@@ -6,33 +6,27 @@
 ### Who Am I
 
 - ✏ Backend developer at SK m&service, working with Oracle and Java/Spring
-- 🚅 My hometown is Ulsan, Gyeongsangnam-do in Korea
 
 <hr/>
 
 ### Tech Stack
 
-- 📒 This is main
-<p display="inline-block">
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=square&logo=Oracle&logoColor=white"> 
-  <img src="https://img.shields.io/badge/Java-007396?style=square&logo=Java&logoColor=white">
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=square&logo=Spring&logoColor=white">
-</p>
+<img src="https://img.shields.io/badge/Oracle-F80000?style=square&logo=Oracle&logoColor=white"> <img src="https://img.shields.io/badge/Java-007396?style=square&logo=Java&logoColor=white"> <img src="https://img.shields.io/badge/Spring-6DB33F?style=square&logo=Spring&logoColor=white">
+
 <hr/>
 
-### Education
+### Experiences
 
-- 🏛 Studied in Seokyoung University (2017.03 ~ 2023.02.16)
-- 🥚 SKU - Summer Coding Test Special Lecture (2022.07.03 ~ 07.30)
-- 🥚 Samsung SDS - Summer Algorithm Special Lecture (2022.07.04 ~ 07.15)
-- 🥚 Samsung - DX Part Summer S/W Algorithm Empowerment (2022.07.18 ~ 08.19)
-- 🥚 goorm - Kubernetes professional training course (2022.10.11 ~ 12.30)
+- 🐤 SK m&service - Employee (2023.03.06 ~ )
+- 🐣 SK m&service - Intern (2023.01.02 ~ 2023.02.28) 
+- 🐣 PAPER AND PENCIL - LX Pantos Intern (2022.03 ~ 05)
+- 🐣 PAPER AND PENCIL - LG Uplus Intern (2018.06 ~ 08)
 
 ### Awarded and Certified
 
+- 🌟 SQL Developer (2023.04.14)
 - 🌟 AWS Certified Solutions Architect - Associate certificate (2022.07 ~ 2025.07)
 - ✨ SKU Programming Contest (2022.12.05)
-- 🌟 SQL Developer (2023.04.14)
 
 ### Algorithm
 
@@ -40,12 +34,13 @@
 
 ### Courses and Badges
 
-- 🤗 [Hugging Face Agents Course - Fundamentals of Agents, Unit 1](assets/hf-agents-fundamentals.png) (2026.12.16)
 - ☁️ [Google Cloud Skill Badge - Prompt Design in Vertex AI](https://www.credly.com/badges/36cb1d54-0054-43dd-8e4e-9c44b2205f12) (2026.12.23)
+- 🤗 [Hugging Face Agents Course - Fundamentals of Agents, Unit 1](assets/hf-agents-fundamentals.png) (2026.12.16)
 
-### Experiences
+### Education
 
-- 🐣 PAPER AND PENCIL - LG Uplus Intern (2018.06 ~ 08)
-- 🐣 PAPER AND PENCIL - LX Pantos Intern (2022.03 ~ 05)
-- 🐣 SK m&service - Intern (2023.01.02 ~ 2023.02.28) 
-- 🐤 SK m&service - Employee (2023.03.06 ~ )
+- 🏛 Studied in Seokyoung University (2017.03 ~ 2023.02.16)
+- 🥚 Samsung - DX Part Summer S/W Algorithm Empowerment (2022.07.18 ~ 08.19)
+- 🥚 Samsung SDS - Summer Algorithm Special Lecture (2022.07.04 ~ 07.15)
+- 🥚 goorm - Kubernetes professional training course (2022.10.11 ~ 12.30)
+- 🥚 SKU - Summer Coding Test Special Lecture (2022.07.03 ~ 07.30)
