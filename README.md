@@ -34,6 +34,7 @@
 
 ### Courses and Badges
 
+- 🔵 [IBM SkillsBuild - AI Literacy](https://www.credly.com/badges/0d51790e-2466-4f55-aaa9-b8d4e5000e4e) (2026.12.28)
 - ☁️ [Google Cloud Skill Badge - Prompt Design in Vertex AI](https://www.credly.com/badges/36cb1d54-0054-43dd-8e4e-9c44b2205f12) (2026.12.23)
 - 🤗 [Hugging Face Agents Course - Fundamentals of Agents, Unit 1](assets/hf-agents-fundamentals.png) (2026.12.16)
 
